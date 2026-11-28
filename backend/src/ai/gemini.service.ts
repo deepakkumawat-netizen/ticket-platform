@@ -25,7 +25,7 @@ export class GeminiService {
 
   private get model(): string {
     // Override via GEMINI_MODEL if this default is ever wrong/retired.
-    return this.config.get<string>('GEMINI_MODEL') ?? 'gemini-3.7-flash';
+    return this.config.get<string>('GEMINI_MODEL') ?? 'gemini-flash-lite-latest';
   }
 
   private async request(prompt: string, responseSchema?: object): Promise<string> {

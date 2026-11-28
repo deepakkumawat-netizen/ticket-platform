@@ -22,7 +22,7 @@ export class GroqService {
 
   private get model(): string {
     // Override via GROQ_MODEL if this default is ever retired — same
-    // pattern as GEMINI_MODEL. Was llama-3.3-70b-versatile (picked
+    // pattern as GEMINI_MODEL. Was openai/gpt-oss-120b (picked
     // 2026-08-25), but Groq dropped that model — live-confirmed 404
     // "does not exist or you do not have access to it" on 2026-08-31.
     // Switched to openai/gpt-oss-20b, Groq's fastest current production model.
